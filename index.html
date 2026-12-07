@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jemsheera Basheer Kunju | Backend and AI, Computer Science Student</title>
-<meta name="description" content="Final-year computer science student building backend systems and applied AI. Creator of LearnWise. Looking for a software or backend internship.">
-<meta property="og:title" content="Jemsheera Basheer Kunju | Backend and AI">
-<meta property="og:description" content="Computer science student building backend systems and applied AI. Looking for a software or backend internship.">
+<title>Jemsheera Basheer Kunju | Software, Data Science and AI</title>
+<meta name="description" content="Final-year computer science student working across software, data science and AI. Creator of LearnWise. Open to internships and full-time roles.">
+<meta property="og:title" content="Jemsheera Basheer Kunju | Software, Data Science and AI">
+<meta property="og:description" content="Computer science student working across software, data science and AI. Open to internships and full-time roles.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
@@ -41,9 +41,6 @@ nav a:hover{color:var(--pop)}
 h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,12vw,8.5rem);line-height:.92;letter-spacing:-.04em;margin:clamp(2.5rem,8vw,5rem) 0 1.75rem;color:var(--pop);max-width:9ch}
 .lede{font-family:var(--display);font-weight:600;font-size:clamp(1.35rem,3.2vw,2.1rem);line-height:1.2;max-width:26ch;margin:0 0 1rem}
 .sub{color:var(--hero-muted);max-width:48ch;margin:0 0 1.75rem}
-.status{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem 2rem;border-top:1px solid #4A3478;padding-top:1.25rem;margin-top:2rem;font-size:.98rem}
-.status dt{color:var(--hero-muted);font-size:.9rem}
-.status dd{margin:0;font-weight:700}
 .cta{display:inline-block;background:var(--pop);color:#24123F!important;font-weight:700;padding:.8rem 1.4rem;border-radius:10px;text-decoration:none}
 .cta:hover{filter:brightness(.92)}
 .ghost{display:inline-block;margin-left:.5rem;padding:.8rem 1.1rem;font-weight:700;text-decoration:underline;text-underline-offset:.25em}
@@ -71,9 +68,35 @@ p{margin:0 0 1rem;max-width:62ch}
 .ledger .d{color:var(--muted);font-size:.96rem;padding-top:.15rem}
 .ledger p{margin:.2rem 0 0}
 
-dl.skills{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:.7rem 2rem;max-width:62ch}
-dl.skills dt{font-family:var(--display);font-weight:700}
-dl.skills dd{margin:0}
+/* experience slider */
+.stage{position:relative}
+.track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:18px}
+@media (prefers-reduced-motion:reduce){.track{scroll-behavior:auto}}
+.slide{flex:0 0 100%;scroll-snap-align:start;background:var(--hero);color:var(--hero-ink);border:2px solid #4A3478;border-radius:18px;padding:clamp(1.5rem,4vw,2.5rem) clamp(2.25rem,6vw,4rem);min-height:15rem}
+.slide .d{color:var(--hero-muted);font-size:.96rem;margin:0 0 .6rem}
+.slide h3{font-size:1.55rem;margin-bottom:.35rem;color:var(--pop)}
+.slide .org{font-weight:700;margin:0 0 .9rem}
+.slide p:last-child{margin-bottom:0}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:2.75rem;height:2.75rem;border-radius:50%;border:0;padding:0;background:var(--pop);color:#24123F;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.arrow svg{width:1.25rem;height:1.25rem}
+.arrow.prev{left:-.9rem}
+.arrow.next{right:-.9rem}
+.arrow:disabled{opacity:.35;cursor:default}
+.arrow:not(:disabled):hover{filter:brightness(.92)}
+.arrow:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.controls{margin-top:.9rem;text-align:center}
+.count{color:var(--muted);font-size:.96rem}
+
+/* tables */
+.table-wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+table.data{width:100%;border-collapse:collapse;font-size:1rem}
+table.data th,table.data td{text-align:left;vertical-align:top;padding:.9rem 1.15rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+table.data thead th{background:var(--hero);color:var(--hero-ink);font-family:var(--display);font-weight:700;font-size:.95rem;border-bottom:0}
+table.data tbody th{font-family:var(--display);font-weight:700;width:11rem}
+table.data tbody tr:last-child>*{border-bottom:0}
+table.data tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg) 55%,var(--surface))}
 
 .contact-mail{font-family:var(--display);font-weight:800;font-size:clamp(1.35rem,4.4vw,2.6rem);letter-spacing:-.025em;word-break:break-word;line-height:1.1;display:inline-block;margin-bottom:1rem}
 .contact-links{display:flex;gap:1.5rem;flex-wrap:wrap;font-weight:700}
@@ -83,8 +106,13 @@ footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2.5rem;m
 @media (max-width:720px){
   .row{grid-template-columns:1fr;gap:.9rem}
   .ledger>div{grid-template-columns:1fr}
-  dl.skills{grid-template-columns:1fr;gap:.1rem}
-  dl.skills dd{margin-bottom:.8rem}
+  table.data tbody th{width:7.5rem}
+  table.stack thead{display:none}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack tr{border-bottom:1px solid var(--line);padding:.55rem 0}
+  table.stack tr:last-child{border-bottom:0}
+  table.stack td{border:0;padding:.3rem 1.15rem}
+  table.stack td::before{content:attr(data-label);display:block;color:var(--muted);font-size:.85rem}
   .project .layers li{grid-template-columns:6.25rem 1fr}
   .ghost{margin:.5rem 0 0}
 }
@@ -101,15 +129,10 @@ footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2.5rem;m
       <a href="#contact">Contact</a>
     </nav>
     <h1>Jemsheera Basheer Kunju</h1>
-    <p class="lede">I build backend systems and the AI features that sit on top of them.</p>
-    <p class="sub">Final-year computer science student at Government College of Engineering, Kannur, graduating in 2027. Looking for a software or backend internship.</p>
+    <p class="lede">I build software, work with data, and explore applied AI.</p>
+    <p class="sub">Final-year computer science student at Government College of Engineering, Kannur, graduating in 2027. I’m looking for data science and software internships and full-time roles, and I’m keen to explore AI.</p>
     <a class="cta" href="#contact">Get in touch</a>
     <a class="ghost" href="https://github.com/jemsheerabasheer/LearnWise">See LearnWise on GitHub</a>
-    <dl class="status">
-      <div><dt>Looking for</dt><dd>Software or backend internships</dd></div>
-      <div><dt>Where</dt><dd>India or remote</dd></div>
-      <div><dt>Based in</dt><dd>Kollam, Kerala</dd></div>
-    </dl>
   </div>
 </header>
 
@@ -141,37 +164,38 @@ footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2.5rem;m
   <section id="experience">
     <div class="row">
       <h2>Experience</h2>
-      <div class="ledger">
-        <div>
-          <div class="d">2026 to present</div>
-          <div>
+      <div class="slider">
+        <div class="stage">
+          <button type="button" class="arrow prev" id="exp-prev" aria-label="Previous role"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 5 8 12 15 19"/></svg></button>
+          <div class="track" id="exp-track" tabindex="0" role="region" aria-label="Experience, one role at a time">
+          <article class="slide">
+            <p class="d">2026 to present</p>
             <h3>Member Development Co-ordinator, Malabar Hub</h3>
-            <p class="when">IEEE EdSoc Kerala Chapter</p>
+            <p class="org">IEEE EdSoc Kerala Chapter</p>
             <p>I coordinate ambassador activities and member engagement, and work with student teams to run technical programs and outreach.</p>
-          </div>
-        </div>
-        <div>
-          <div class="d">December 2025 to present</div>
-          <div>
+          </article>
+          <article class="slide">
+            <p class="d">December 2025 to present</p>
             <h3>Program Head</h3>
-            <p class="when">Algon DC, GCEK</p>
-          </div>
-        </div>
-        <div>
-          <div class="d">2024 to 2026</div>
-          <div>
+            <p class="org">Algon DC, GCEK</p>
+            <p>I’ve held this role at Government College of Engineering, Kannur since December 2025.</p>
+          </article>
+          <article class="slide">
+            <p class="d">2024 to 2026</p>
             <h3>Communication Head, after a year as Documentation Volunteer</h3>
-            <p class="when">SHE, GCEK</p>
-          </div>
-        </div>
-        <div>
-          <div class="d">14 days</div>
-          <div>
+            <p class="org">SHE, GCEK</p>
+            <p>I started in 2024 as a documentation volunteer and took over communication for the group in 2025.</p>
+          </article>
+          <article class="slide">
+            <p class="d">14 days</p>
             <h3>Data Science Intern</h3>
-            <p class="when">PhiScape, Kollam</p>
+            <p class="org">PhiScape, Kollam</p>
             <p>I cleaned and analysed datasets in Python and applied basic data science techniques.</p>
-          </div>
+          </article>
         </div>
+          <button type="button" class="arrow next" id="exp-next" aria-label="Next role"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 5 16 12 9 19"/></svg></button>
+        </div>
+        <div class="controls"><span class="count" id="exp-count" aria-live="polite">1 of 4</span></div>
       </div>
     </div>
   </section>
@@ -179,35 +203,33 @@ footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2.5rem;m
   <section id="skills">
     <div class="row">
       <h2>Skills</h2>
-      <dl class="skills">
-        <dt>Languages</dt><dd>Python, JavaScript, Java, C</dd>
-        <dt>Backend</dt><dd>Node.js, Express.js, MongoDB, SQL, JWT authentication</dd>
-        <dt>Core CS</dt><dd>Data structures and algorithms, OOP, DBMS, operating systems, computer networks</dd>
-        <dt>Data science</dt><dd>NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn</dd>
-        <dt>Web</dt><dd>HTML, CSS</dd>
-        <dt>Tools</dt><dd>Git, GitHub</dd>
-      </dl>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th scope="col">Area</th><th scope="col">Technologies</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Languages</th><td>Python, JavaScript, Java, C</td></tr>
+            <tr><th scope="row">Data science</th><td>NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn</td></tr>
+            <tr><th scope="row">AI</th><td>LLaMA and Ollama, used in LearnWise</td></tr>
+            <tr><th scope="row">Core CS</th><td>Data structures and algorithms, OOP, DBMS, operating systems, computer networks</td></tr>
+            <tr><th scope="row">Software and web</th><td>Node.js, Express.js, MongoDB, SQL, JWT authentication, HTML, CSS</td></tr>
+            <tr><th scope="row">Tools</th><td>Git, GitHub</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
   <section id="education">
     <div class="row">
       <h2>Education</h2>
-      <div class="ledger">
-        <div>
-          <div class="d">2023 to 2027</div>
-          <div>
-            <h3>B.Tech, Computer Science and Engineering</h3>
-            <p class="when">Government College of Engineering, Kannur. CGPA 8.33</p>
-          </div>
-        </div>
-        <div>
-          <div class="d">2022 to 2023</div>
-          <div>
-            <h3>Class XII</h3>
-            <p class="when">St. Jude Public School, Thrissur. 93.2%</p>
-          </div>
-        </div>
+      <div class="table-wrap">
+        <table class="data stack">
+          <thead><tr><th scope="col">Qualification</th><th scope="col">Institution</th><th scope="col">Years</th><th scope="col">Score</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Qualification"><strong>B.Tech, Computer Science and Engineering</strong></td><td data-label="Institution">Government College of Engineering, Kannur</td><td data-label="Years">2023 to 2027</td><td data-label="Score">CGPA 8.33</td></tr>
+            <tr><td data-label="Qualification"><strong>Class XII (Bio-Maths)</strong></td><td data-label="Institution">St. Jude Public School, Thrissur</td><td data-label="Years">2022 to 2023</td><td data-label="Score">93.2%</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -216,12 +238,13 @@ footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2.5rem;m
     <div class="row" style="border-bottom:0;padding-bottom:0">
       <h2>Contact</h2>
       <div>
-        <p>I’m looking for an internship where I can work on real backend features. The quickest way to reach me is email.</p>
+        <p>I’m looking for data science and software internships and full-time roles, and I’m keen to explore AI. Email is the quickest way to reach me.</p>
         <a class="contact-mail" href="mailto:jemsheerabasheerkunju@gmail.com">jemsheerabasheerkunju@gmail.com</a>
         <div class="contact-links">
           <a href="https://github.com/jemsheerabasheer">GitHub</a>
           <a href="https://www.linkedin.com/in/jemsheera-basheer-kunju-22a7b2369/">LinkedIn</a>
         </div>
+        <p style="margin:1rem 0 0;color:var(--muted)">Based in Kollam, Kerala. Open to India or remote.</p>
       </div>
     </div>
   </section>
@@ -230,5 +253,21 @@ footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2.5rem;m
 <footer>
   <div class="wrap">Jemsheera Basheer Kunju, Kollam, Kerala. 2026</div>
 </footer>
+<script>
+(function(){
+  var t=document.getElementById('exp-track'),p=document.getElementById('exp-prev'),n=document.getElementById('exp-next'),c=document.getElementById('exp-count');
+  if(!t)return;
+  var total=t.children.length;
+  function step(){return total>1?t.children[1].offsetLeft-t.children[0].offsetLeft:t.clientWidth}
+  function idx(){return Math.max(0,Math.min(total-1,Math.round(t.scrollLeft/step())))}
+  function update(){var i=idx();c.textContent=(i+1)+' of '+total;p.disabled=i===0;n.disabled=i===total-1}
+  function go(i){t.scrollTo({left:i*step()})}
+  p.addEventListener('click',function(){go(idx()-1)});
+  n.addEventListener('click',function(){go(idx()+1)});
+  t.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',update);
+  update();
+})();
+</script>
 </body>
 </html>
