@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jemsheera Basheer Kunju | Backend and AI, Computer Science Student</title>
+<meta name="description" content="Final-year computer science student building backend systems and applied AI. Creator of LearnWise. Looking for a software or backend internship.">
+<meta property="og:title" content="Jemsheera Basheer Kunju | Backend and AI">
+<meta property="og:description" content="Computer science student building backend systems and applied AI. Looking for a software or backend internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --hero:#24123F; --hero-ink:#F4EFFF; --hero-muted:#C8B9EA; --pop:#F4D35E;
+  --bg:#F3EEFC; --surface:#FFFFFF; --ink:#1E1033; --muted:#55466F; --line:#D6CBEB; --accent:#B81D66;
+  --display:"Syne","Arial Black",Arial,sans-serif;
+  --body:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#160B29;--surface:#221440;--ink:#F1EBFF;--muted:#BBAEDB;--line:#3A2A63;--accent:#FF7DB4;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#160B29;--surface:#221440;--ink:#F1EBFF;--muted:#BBAEDB;--line:#3A2A63;--accent:#FF7DB4;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{background:var(--hero);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--pop);outline-offset:3px;border-radius:4px}
+.wrap{max-width:66rem;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
+
+/* hero */
+.hero{background:var(--hero);color:var(--hero-ink);padding-bottom:clamp(3rem,9vw,6rem)}
+.hero a{color:var(--hero-ink)}
+nav{display:flex;gap:1.5rem;overflow-x:auto;padding:1.25rem 0;font-weight:500;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{text-decoration:none;white-space:nowrap;color:var(--hero-muted)}
+nav a:hover{color:var(--pop)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,12vw,8.5rem);line-height:.92;letter-spacing:-.04em;margin:clamp(2.5rem,8vw,5rem) 0 1.75rem;color:var(--pop);max-width:9ch}
+.lede{font-family:var(--display);font-weight:600;font-size:clamp(1.35rem,3.2vw,2.1rem);line-height:1.2;max-width:26ch;margin:0 0 1rem}
+.sub{color:var(--hero-muted);max-width:48ch;margin:0 0 1.75rem}
+.status{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem 2rem;border-top:1px solid #4A3478;padding-top:1.25rem;margin-top:2rem;font-size:.98rem}
+.status dt{color:var(--hero-muted);font-size:.9rem}
+.status dd{margin:0;font-weight:700}
+.cta{display:inline-block;background:var(--pop);color:#24123F!important;font-weight:700;padding:.8rem 1.4rem;border-radius:10px;text-decoration:none}
+.cta:hover{filter:brightness(.92)}
+.ghost{display:inline-block;margin-left:.5rem;padding:.8rem 1.1rem;font-weight:700;text-decoration:underline;text-underline-offset:.25em}
+
+/* sections */
+section{padding:3.25rem 0 0}
+.row{display:grid;grid-template-columns:12rem 1fr;gap:1rem 3rem;padding-bottom:3.25rem;border-bottom:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:700;font-size:1.6rem;line-height:1.1;margin:0;letter-spacing:-.02em}
+h3{font-family:var(--display);font-weight:700;font-size:1.25rem;line-height:1.2;margin:0 0 .3rem;letter-spacing:-.01em}
+p{margin:0 0 1rem;max-width:62ch}
+.when{color:var(--muted);font-size:.96rem;margin:0 0 .4rem}
+
+/* project */
+.project{background:var(--surface);border:2px solid var(--ink);border-radius:18px;padding:clamp(1.25rem,3vw,2rem)}
+.project h3{font-size:2rem}
+.project ul{margin:0 0 1.25rem;padding-left:1.15rem;max-width:58ch}
+.project li{margin-bottom:.4rem}
+.project .layers{list-style:none;margin:0 0 1.5rem;padding:0;display:grid;gap:.5rem;max-width:34rem}
+.project .layers li{margin:0;display:grid;grid-template-columns:7.5rem 1fr;align-items:center;border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:8px;padding:.6rem .9rem;background:var(--bg)}
+.project .layers b{font-family:var(--display)}
+
+/* ledger */
+.ledger>div{display:grid;grid-template-columns:10rem 1fr;gap:.25rem 2rem;padding:0 0 1.4rem;margin:0 0 1.4rem;border-bottom:1px solid var(--line)}
+.ledger>div:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.ledger .d{color:var(--muted);font-size:.96rem;padding-top:.15rem}
+.ledger p{margin:.2rem 0 0}
+
+dl.skills{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:.7rem 2rem;max-width:62ch}
+dl.skills dt{font-family:var(--display);font-weight:700}
+dl.skills dd{margin:0}
+
+.contact-mail{font-family:var(--display);font-weight:800;font-size:clamp(1.35rem,4.4vw,2.6rem);letter-spacing:-.025em;word-break:break-word;line-height:1.1;display:inline-block;margin-bottom:1rem}
+.contact-links{display:flex;gap:1.5rem;flex-wrap:wrap;font-weight:700}
+
+footer{background:var(--hero);color:var(--hero-muted);padding:1.75rem 0 2.5rem;margin-top:3.25rem;font-size:.95rem}
+
+@media (max-width:720px){
+  .row{grid-template-columns:1fr;gap:.9rem}
+  .ledger>div{grid-template-columns:1fr}
+  dl.skills{grid-template-columns:1fr;gap:.1rem}
+  dl.skills dd{margin-bottom:.8rem}
+  .project .layers li{grid-template-columns:6.25rem 1fr}
+  .ghost{margin:.5rem 0 0}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#project">Project</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <h1>Jemsheera Basheer Kunju</h1>
+    <p class="lede">I build backend systems and the AI features that sit on top of them.</p>
+    <p class="sub">Final-year computer science student at Government College of Engineering, Kannur, graduating in 2027. Looking for a software or backend internship.</p>
+    <a class="cta" href="#contact">Get in touch</a>
+    <a class="ghost" href="https://github.com/jemsheerabasheer/LearnWise">See LearnWise on GitHub</a>
+    <dl class="status">
+      <div><dt>Looking for</dt><dd>Software or backend internships</dd></div>
+      <div><dt>Where</dt><dd>India or remote</dd></div>
+      <div><dt>Based in</dt><dd>Kollam, Kerala</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="project">
+    <div class="row">
+      <h2>Project</h2>
+      <div>
+        <div class="project">
+          <h3>LearnWise</h3>
+          <p class="when">January to March 2026</p>
+          <p>A learning platform that recommends what to study next. The recommendations come from LLaMA, run locally through Ollama.</p>
+          <ul class="layers" aria-label="LearnWise stack">
+            <li><b>AI</b><span>LLaMA through Ollama</span></li>
+            <li><b>API</b><span>Node.js and Express.js</span></li>
+            <li><b>Data</b><span>MongoDB</span></li>
+            <li><b>Security</b><span>JWT sign-in, bcrypt password hashing</span></li>
+          </ul>
+          <ul>
+            <li>I built the backend: the server, the database layer and the authentication.</li>
+            <li>I worked with teammates using Git and GitHub for version control.</li>
+          </ul>
+          <a href="https://github.com/jemsheerabasheer/LearnWise">Read the code on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="row">
+      <h2>Experience</h2>
+      <div class="ledger">
+        <div>
+          <div class="d">2026 to present</div>
+          <div>
+            <h3>Member Development Co-ordinator, Malabar Hub</h3>
+            <p class="when">IEEE EdSoc Kerala Chapter</p>
+            <p>I coordinate ambassador activities and member engagement, and work with student teams to run technical programs and outreach.</p>
+          </div>
+        </div>
+        <div>
+          <div class="d">December 2025 to present</div>
+          <div>
+            <h3>Program Head</h3>
+            <p class="when">Algon DC, GCEK</p>
+          </div>
+        </div>
+        <div>
+          <div class="d">2024 to 2026</div>
+          <div>
+            <h3>Communication Head, after a year as Documentation Volunteer</h3>
+            <p class="when">SHE, GCEK</p>
+          </div>
+        </div>
+        <div>
+          <div class="d">14 days</div>
+          <div>
+            <h3>Data Science Intern</h3>
+            <p class="when">PhiScape, Kollam</p>
+            <p>I cleaned and analysed datasets in Python and applied basic data science techniques.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="row">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>Python, JavaScript, Java, C</dd>
+        <dt>Backend</dt><dd>Node.js, Express.js, MongoDB, SQL, JWT authentication</dd>
+        <dt>Core CS</dt><dd>Data structures and algorithms, OOP, DBMS, operating systems, computer networks</dd>
+        <dt>Data science</dt><dd>NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn</dd>
+        <dt>Web</dt><dd>HTML, CSS</dd>
+        <dt>Tools</dt><dd>Git, GitHub</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="row">
+      <h2>Education</h2>
+      <div class="ledger">
+        <div>
+          <div class="d">2023 to 2027</div>
+          <div>
+            <h3>B.Tech, Computer Science and Engineering</h3>
+            <p class="when">Government College of Engineering, Kannur. CGPA 8.33</p>
+          </div>
+        </div>
+        <div>
+          <div class="d">2022 to 2023</div>
+          <div>
+            <h3>Class XII</h3>
+            <p class="when">St. Jude Public School, Thrissur. 93.2%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="row" style="border-bottom:0;padding-bottom:0">
+      <h2>Contact</h2>
+      <div>
+        <p>I’m looking for an internship where I can work on real backend features. The quickest way to reach me is email.</p>
+        <a class="contact-mail" href="mailto:jemsheerabasheerkunju@gmail.com">jemsheerabasheerkunju@gmail.com</a>
+        <div class="contact-links">
+          <a href="https://github.com/jemsheerabasheer">GitHub</a>
+          <a href="https://www.linkedin.com/in/jemsheera-basheer-kunju-22a7b2369/">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Jemsheera Basheer Kunju, Kollam, Kerala. 2026</div>
+</footer>
+</body>
+</html>
